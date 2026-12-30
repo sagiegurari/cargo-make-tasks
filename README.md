@@ -1,5 +1,6 @@
 # cargo-make-tasks
 
+[![CI](https://github.com/sagiegurari/cargo-make-tasks/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/sagiegurari/cargo-make-tasks/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/sagiegurari/cargo-make-tasks)](https://github.com/sagiegurari/cargo-make-tasks/releases)
 [![license](https://img.shields.io/github/license/sagiegurari/cargo-make-tasks)](https://github.com/sagiegurari/cargo-make-tasks/blob/master/LICENSE)
 
